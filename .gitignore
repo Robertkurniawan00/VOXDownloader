@@ -1,0 +1,8 @@
+*.db
+*.key
+*.pem
+*.exe
+*.zip
+*.msi
+.DS_Store
+Thumbs.db

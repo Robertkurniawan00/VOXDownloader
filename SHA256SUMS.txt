@@ -1,0 +1,2 @@
+152a635a4ddcfb5693d66df3a5d4095c9ba70a63c54e335f150ef111d0c9650e  VOXDownloader_v3.0_Setup.exe
+b9b1d31433931d8e2b0cf35412748ee813f7f37f0eaf25c5fdb810804647f186  VOXDownloader_v3.0_Portable.zip
